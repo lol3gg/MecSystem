@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contatta Mec. System s.r.l. — Urbania (PU). Tel. 0722 317961, info@mecsystemsrl.it" />
+    <title>Contatti — Mec. System</title>
+    <link rel="icon" href="assets/logo.png" type="image/png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body data-page="contatti">
+    <div id="site-header"></div>
+
+    <header class="page-hero has-media">
+      <img class="page-hero-photo" src="assets/images/AQ9A5017-min-scaled.jpg" alt="" decoding="async" />
+      <p class="eyebrow" style="max-width: var(--max-w); margin: 0 auto 1rem">Siamo a disposizione</p>
+      <h1>Contatti</h1>
+      <p>Per preventivi, capacità produttiva o visite in officina — contattaci senza impegno.</p>
+    </header>
+
+    <section class="section">
+      <div class="section-inner contact-grid">
+        <div class="contact-card reveal contact-meta">
+          <h3>Mec. System s.r.l.</h3>
+          <p><strong>Sede operativa</strong></p>
+          <p>
+            Zona Industriale San Giovanni<br />
+            Loc. San Giorgio, 41/A<br />
+            61049 Urbania (PU) — Italia
+          </p>
+          <p><strong>Telefono</strong><br /><a href="tel:+390722317961">0722 317961</a></p>
+          <p><strong>Email</strong><br /><a href="mailto:info@mecsystemsrl.it">info@mecsystemsrl.it</a></p>
+          <p><strong>Commerciale</strong><br />Marco Marini — area vendite e nuovi progetti</p>
+          <p><strong>P.IVA / C.F.</strong><br />02137210411</p>
+          <p style="font-size: 0.9rem; color: var(--text-muted)">
+            Società soggetta a direzione e coordinamento da parte di M + S S.r.l.
+          </p>
+        </div>
+        <div class="map-embed reveal">
+          <iframe
+            title="Mappa — Mec. System Urbania"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=Mec+System+Urbania+Zona+Industriale+San+Giovanni&t=&z=15&ie=UTF8&iwloc=&output=embed"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0">
+      <div class="section-inner contact-grid">
+        <form
+          class="contact-card reveal contact-form"
+          action="mailto:info@mecsystemsrl.it"
+          method="POST"
+          enctype="text/plain"
+        >
+          <h3>Richiesta preventivo</h3>
+          <label>Nome e azienda <input type="text" name="nome" required placeholder="Nome Cognome / Ragione sociale" /></label>
+          <label>Email <input type="email" name="email" required placeholder="email@azienda.it" /></label>
+          <label>Telefono <input type="tel" name="telefono" placeholder="0722..." /></label>
+          <label>
+            Tipo richiesta
+            <select name="tipo">
+              <option>Preventivo lavorazioni</option>
+              <option>Produzione in serie</option>
+              <option>Documentazione qualità</option>
+              <option>Visita in officina</option>
+            </select>
+          </label>
+          <label>Messaggio <textarea name="messaggio" placeholder="Materiale, quantità, tempi, note..."></textarea></label>
+          <button class="btn btn-primary" type="submit">Invia richiesta</button>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0">
+            In alternativa scrivi a <a href="mailto:info@mecsystemsrl.it">info@mecsystemsrl.it</a> allegando il disegno tecnico.
+          </p>
+        </form>
+        <div class="contact-card reveal">
+          <h3>Orari e risposta</h3>
+          <p style="color: var(--text-muted)">
+            Dal lunedì al venerdì rispondiamo alle richieste commerciali e tecniche.
+            Per urgenze produttive contattaci telefonicamente.
+          </p>
+          <ul class="feature-list">
+            <li>Risposta a preventivi con fattibilità preliminare</li>
+            <li>Possibilità di visita in Zona Industriale San Giovanni</li>
+            <li>Area di consegna: Italia ed Europa</li>
+          </ul>
+          <a class="btn btn-ghost" href="tel:+390722317961" style="margin-top: 1rem">Chiama ora</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="site-footer"></div>
+    <script src="js/layout.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
